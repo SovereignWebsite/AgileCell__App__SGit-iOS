@@ -1,0 +1,18 @@
+{
+  "cell": "AgileCell__App__SGit-iOS",
+  "title": "SGit iOS",
+  "topic": "app",
+  "name": "sgit-ios",
+  "address": "https://sgit-ios.app.cells.sovereignweb.site",
+  "description": "The cell that builds the SGit iOS app: its board, backlog, specs, decisions and pages. The app's code stays in VoiceDebrief/VoiceDebrief__App__iOS (Apps/SGit).",
+  "lead": "cl-1.ios.sgit@SovereignWebsite.dinis",
+  "maintainer": "conductor.c@SovereignWebsite.dinis",
+  "members": [],
+  "status": "forming",
+  "started": "",
+  "ends": "",
+  "outputs": {
+    "video": "GitHub Releases of this repository, one per approved version",
+    "working_media": "sgit vault (not git)"
+  }
+}

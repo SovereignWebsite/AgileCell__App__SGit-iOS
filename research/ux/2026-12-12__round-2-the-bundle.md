@@ -94,3 +94,22 @@ A proposal from the synthetic panel's answers, for cl-1.design to shape and the 
 4. **Photos from a web page.** Saving a set of images into Photos as an album named after the job, from Safari, may not be possible from a web page (I am not aware of a way; to check on a device). If not, "Save all photos" through the share sheet is the nearest, without the album, or the SGit app opens the link (flow 3, `onOpenURL`, not built).
 5. **Large files in the browser.** The journalist read `open.js` as holding a whole file in memory (first pass, B.2). That decides whether a 2 GB video can be offered on a phone at all; one test on a device with the 634 MB file would settle it.
 6. **Stripping PDFs.** The app's "Remove location and camera details" covers photos and videos. PDF author and creator fields are not in any spec or build.
+
+## After the lead's answers (01:47 UTC)
+
+The lead answered the six in `research/engineering/2026-12-12__bundle-and-card-format.md` (1e60ee9). The proposal is "SGit bundle v1": one transfer; entry 0 is the card with the index; each file is its own sealed entry, fetched by range; a visit counts once. What that means for the words and screens:
+
+1. **With a download limit, opening the page uses it.**
+   - The card is read through the same download address, so a visit counts even if nothing is saved. A download address lasts an hour (`LabServerAsks.swift`), so coming back later is a second visit.
+   - Under "1 download" (the journalist's choice), the page should say before anything else: "**You can open this once. Save what you need now.**"
+   - On the sender's side, the sheet should say: "Opening the page counts, even if nothing is saved."
+   - This lasts until the SG/Send team counts on the last byte instead (the lead's ask).
+2. **The sender's count is "opened or downloaded".** The lead's honest wording, "opened or downloaded N times", replaces "2 of 5 downloads" for bundles in the link-control states. It is still the sender's alone, never shown on the page.
+3. **No previews still sends names.**
+   - The card's index holds each file's name. The journalist wants original names kept out, so the per-file "Name it for sending" must write into the card. With No previews on, it should default to "Document 1.jpg", "Interview.mov", "Notes.pdf", not stay a per-file option.
+   - The note and the job's name are in the card too, so the "never from a place or a person" rule for suggested names matters here.
+4. **On the web, "Save all photos" is the share sheet's "Save N images", with no album.** The album the family asked for needs the app to open the link (a universal link, not built: flow 3 step 1). The page's words should not promise an album.
+5. **Thumbnails stop at 60.**
+   - Past that, the grid ends with "and 12 more photos" and a plain list.
+   - The page needs a tile with no picture for a file the card has no thumbnail for.
+6. **Every send gets a card, one file included.** So the send sheet asks for the sender's name (once, in Settings) and offers a note for a single file too, not only for jobs.
